@@ -1,5 +1,5 @@
 <div align="center">
-![Status](https://img.shields.io/badge/status-work_in_progress-yellow?style=flat-square)
+<img src="https://img.shields.io/badge/status-work_in_progress-yellow?style=flat-square">
 </div>
 
 # OpenSC
