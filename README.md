@@ -4,4 +4,10 @@
 </div>
 
 # OpenSC
-A low-level, assembly-like embedded programming language with a bytecode VM, designed for creating applications or scripts for software programs.
+> [!WARNING]
+> For beginners, it is recommended to use a high-level wrapper for the programming language: [Scalar](https://github.com/iteractivacc/Scalar)
+
+A low-level, assembly-like programming language with a bytecode VM (Runtime), designed for creating applications.
+
+# OpenSC Runtime (OSR)
+Runtime can be downloaded in different forms: an installer and a portable program.
