@@ -9,5 +9,5 @@
 
 A low-level, assembly-like programming language with a bytecode VM (Runtime), designed for creating applications.
 
-# OpenSC Runtime (OSR)
+# OpenSC Desktop Runtime (SCR)
 Runtime can be downloaded in different forms: an installer and a portable program.
